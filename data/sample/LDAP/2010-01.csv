@@ -1,0 +1,61 @@
+employee_name,user_id,email,role,business_unit,functional_unit,department,team,supervisor
+Employee 000,TIX6874,tix6874@dtaa.com,Salesman,1,Sales,Sales,Team 0,Employee 024
+Employee 001,ZWX9684,zwx9684@dtaa.com,ITAdmin,1,IT,IT,Team 1,Employee 044
+Employee 002,AOY5080,aoy5080@dtaa.com,Engineer,1,Engineering,Engineering,Team 2,Employee 054
+Employee 003,UBF2854,ubf2854@dtaa.com,Accountant,1,Finance,Finance,Team 3,Employee 054
+Employee 004,LPH7238,lph7238@dtaa.com,Manager,1,Management,Management,Team 4,
+Employee 005,RDS5085,rds5085@dtaa.com,Salesman,1,Sales,Sales,Team 5,Employee 029
+Employee 006,AXG7687,axg7687@dtaa.com,ITAdmin,1,IT,IT,Team 0,Employee 029
+Employee 007,IFY7380,ify7380@dtaa.com,Engineer,1,Engineering,Engineering,Team 1,Employee 024
+Employee 008,FYZ2178,fyz2178@dtaa.com,Accountant,1,Finance,Finance,Team 2,Employee 054
+Employee 009,ETT8288,ett8288@dtaa.com,Manager,1,Management,Management,Team 3,
+Employee 010,EEA1087,eea1087@dtaa.com,Salesman,1,Sales,Sales,Team 4,Employee 029
+Employee 011,GYG3717,gyg3717@dtaa.com,ITAdmin,1,IT,IT,Team 5,Employee 059
+Employee 012,FJK4258,fjk4258@dtaa.com,Engineer,1,Engineering,Engineering,Team 0,Employee 034
+Employee 013,RVU4355,rvu4355@dtaa.com,Accountant,1,Finance,Finance,Team 1,Employee 029
+Employee 014,FWG7278,fwg7278@dtaa.com,Manager,1,Management,Management,Team 2,
+Employee 015,JAL7797,jal7797@dtaa.com,Salesman,1,Sales,Sales,Team 3,Employee 014
+Employee 016,FEI2067,fei2067@dtaa.com,ITAdmin,1,IT,IT,Team 4,Employee 059
+Employee 017,KJT1055,kjt1055@dtaa.com,Engineer,1,Engineering,Engineering,Team 5,Employee 039
+Employee 018,TVW6536,tvw6536@dtaa.com,Accountant,1,Finance,Finance,Team 0,Employee 029
+Employee 019,CJL6014,cjl6014@dtaa.com,Manager,1,Management,Management,Team 1,
+Employee 020,PWK4027,pwk4027@dtaa.com,Salesman,1,Sales,Sales,Team 2,Employee 029
+Employee 021,PPW3885,ppw3885@dtaa.com,ITAdmin,1,IT,IT,Team 3,Employee 044
+Employee 022,BIA6859,bia6859@dtaa.com,Engineer,1,Engineering,Engineering,Team 4,Employee 014
+Employee 023,MAR7862,mar7862@dtaa.com,Accountant,1,Finance,Finance,Team 5,Employee 044
+Employee 024,LMS1148,lms1148@dtaa.com,Manager,1,Management,Management,Team 0,
+Employee 025,OBW3964,obw3964@dtaa.com,Salesman,1,Sales,Sales,Team 1,Employee 014
+Employee 026,TGD5031,tgd5031@dtaa.com,ITAdmin,1,IT,IT,Team 2,Employee 019
+Employee 027,OLQ6812,olq6812@dtaa.com,Engineer,1,Engineering,Engineering,Team 3,Employee 029
+Employee 028,QIY8583,qiy8583@dtaa.com,Accountant,1,Finance,Finance,Team 4,Employee 039
+Employee 029,DSX7017,dsx7017@dtaa.com,Manager,1,Management,Management,Team 5,
+Employee 030,JBN2493,jbn2493@dtaa.com,Salesman,1,Sales,Sales,Team 0,Employee 024
+Employee 031,GKQ6941,gkq6941@dtaa.com,ITAdmin,1,IT,IT,Team 1,Employee 059
+Employee 032,EKI9931,eki9931@dtaa.com,Engineer,1,Engineering,Engineering,Team 2,Employee 009
+Employee 033,CJV6190,cjv6190@dtaa.com,Accountant,1,Finance,Finance,Team 3,Employee 059
+Employee 034,JFZ2281,jfz2281@dtaa.com,Manager,1,Management,Management,Team 4,
+Employee 035,UEX6067,uex6067@dtaa.com,ITAdmin,1,Sales,Sales,Team 5,Employee 054
+Employee 036,PFX1795,pfx1795@dtaa.com,ITAdmin,1,IT,IT,Team 0,Employee 059
+Employee 037,CTR7650,ctr7650@dtaa.com,Engineer,1,Engineering,Engineering,Team 1,Employee 034
+Employee 038,BHX6633,bhx6633@dtaa.com,ITAdmin,1,Finance,Finance,Team 2,Employee 014
+Employee 039,IOU7910,iou7910@dtaa.com,Manager,1,Management,Management,Team 3,
+Employee 040,EBU1536,ebu1536@dtaa.com,Salesman,1,Sales,Sales,Team 4,Employee 049
+Employee 041,ZPK4392,zpk4392@dtaa.com,ITAdmin,1,IT,IT,Team 5,Employee 049
+Employee 042,EXS3175,exs3175@dtaa.com,Engineer,1,Engineering,Engineering,Team 0,Employee 044
+Employee 043,UZN2747,uzn2747@dtaa.com,Accountant,1,Finance,Finance,Team 1,Employee 054
+Employee 044,FNL3445,fnl3445@dtaa.com,Manager,1,Management,Management,Team 2,
+Employee 045,BNJ3313,bnj3313@dtaa.com,Salesman,1,Sales,Sales,Team 3,Employee 034
+Employee 046,OTF9555,otf9555@dtaa.com,ITAdmin,1,IT,IT,Team 4,Employee 024
+Employee 047,OPW6205,opw6205@dtaa.com,Engineer,1,Engineering,Engineering,Team 5,Employee 049
+Employee 048,PIJ8701,pij8701@dtaa.com,Accountant,1,Finance,Finance,Team 0,Employee 044
+Employee 049,MED7176,med7176@dtaa.com,Manager,1,Management,Management,Team 1,
+Employee 050,RFU9180,rfu9180@dtaa.com,Salesman,1,Sales,Sales,Team 2,Employee 054
+Employee 051,KFC9058,kfc9058@dtaa.com,ITAdmin,1,IT,IT,Team 3,Employee 024
+Employee 052,IQZ9980,iqz9980@dtaa.com,Engineer,1,Engineering,Engineering,Team 4,Employee 059
+Employee 053,QLC6827,qlc6827@dtaa.com,Accountant,1,Finance,Finance,Team 5,Employee 004
+Employee 054,WSV1562,wsv1562@dtaa.com,Manager,1,Management,Management,Team 0,
+Employee 055,YJL5601,yjl5601@dtaa.com,Salesman,1,Sales,Sales,Team 1,Employee 019
+Employee 056,PIY5814,piy5814@dtaa.com,ITAdmin,1,IT,IT,Team 2,Employee 014
+Employee 057,KUF1189,kuf1189@dtaa.com,Engineer,1,Engineering,Engineering,Team 3,Employee 049
+Employee 058,PRY5107,pry5107@dtaa.com,Accountant,1,Finance,Finance,Team 4,Employee 039
+Employee 059,KVI8584,kvi8584@dtaa.com,Manager,1,Management,Management,Team 5,

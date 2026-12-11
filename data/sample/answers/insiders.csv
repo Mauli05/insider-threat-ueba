@@ -1,0 +1,7 @@
+dataset,scenario,details,user,start,end
+sample,1,scenario 1,JAL7797,03/24/2010 00:00:00,03/29/2010 23:59:00
+sample,1,scenario 1,OPW6205,04/11/2010 00:00:00,04/17/2010 23:59:00
+sample,2,scenario 2,GYG3717,04/02/2010 00:00:00,04/23/2010 23:59:00
+sample,2,scenario 2,PIY5814,03/25/2010 00:00:00,04/13/2010 23:59:00
+sample,3,scenario 3,BHX6633,03/31/2010 00:00:00,04/03/2010 23:59:00
+sample,3,scenario 3,UEX6067,04/03/2010 00:00:00,04/05/2010 23:59:00
