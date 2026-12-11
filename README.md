@@ -1,4 +1,4 @@
-# ML Project 4 — Insider Threat & Anomalous User Behaviour Detection (UEBA)
+# Insider Threat & Anomalous User Behaviour Detection (UEBA)
 
 Learns every employee's normal digital behaviour from logon, USB, file, email and web logs, and raises a **risk score**
 when someone suddenly behaves differently — the approach behind UEBA modules in modern SIEMs. Because labelled insiders
@@ -17,7 +17,7 @@ flowchart LR
 ## Project structure
 
 ```
-ml4_insider_threat_ueba/
+insider-threat-ueba/
 ├── data/sample/                 # CERT r4.2-format logs: logon, device, file, email, http, LDAP/, answers/
 ├── notebooks/01_end_to_end_ueba.ipynb
 ├── src/
@@ -36,7 +36,7 @@ ml4_insider_threat_ueba/
 ## Quick start
 
 ```bash
-cd ml4_insider_threat_ueba
+cd insider-threat-ueba
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 
